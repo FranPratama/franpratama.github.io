@@ -207,7 +207,7 @@ export function initContactForm() {
 
   form.addEventListener("submit", async (event) => {
     event.preventDefault();
-    const fields = [...form.querySelectorAll("input, textarea")];
+    const fields = [...form.querySelectorAll(".field input, .field textarea")];
     let valid = true;
     fields.forEach((field) => {
       const invalid = !field.value.trim() || !field.checkValidity();

@@ -24,26 +24,23 @@ export const site = {
   },
   cvUrl: "",
   email: "rkyouya0@gmail.com",
-  formEndpoint: "",
+  formEndpoint: "https://formspree.io/f/xjyrkojq",
   socials: [
     { id: "github", label: "GitHub", url: "https://github.com/FranPratama" },
     { id: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/in/fran-pratama" },
     { id: "instagram", label: "Instagram", url: "https://www.instagram.com/rule.289" },
     { id: "discord", label: "Discord", url: "https://discord.com/users/383915618723692544" },
-    { id: "mail", label: "Email", url: "mailto:rkyouya0@gmail.com" },
   ],
   stats: [
     { id: "years", value: 3 },
-    { id: "repos", value: 67 },
-    { id: "tools", value: 38 },
+    { id: "repos", value: 56 },
+    { id: "tools", value: 35 },
   ],
   arsenal: [
     {
       id: "frontend",
       weapon: "sword",
       skills: [
-        { name: "HTML5", icon: icon("html5") },
-        { name: "CSS3", icon: icon("css3") },
         { name: "JavaScript", icon: icon("javascript") },
         { name: "TypeScript", icon: icon("typescript") },
         { name: "React", icon: icon("react") },
@@ -70,6 +67,7 @@ export const site = {
       skills: [
         { name: "Flutter", icon: icon("flutter") },
         { name: "Dart", icon: icon("dart") },
+        { name: "Kotlin", icon: icon("kotlin") },
       ],
     },
     {
@@ -78,8 +76,6 @@ export const site = {
       skills: [
         { name: "MySQL", icon: icon("mysql") },
         { name: "PostgreSQL", icon: icon("postgresql") },
-        { name: "SQLite", icon: icon("sqlite") },
-        { name: "MongoDB", icon: icon("mongodb") },
       ],
     },
     {
@@ -121,6 +117,14 @@ export const site = {
     },
   ],
   contracts: [
+    {
+      id: "mihon",
+      year: 2026,
+      category: "app",
+      tech: ["Kotlin", "Android", "OkHttp", "kotlinx.serialization", "Gradle"],
+      image: "",
+      repo: "https://github.com/keiyoushi/extensions-source",
+    },
     {
       id: "animus",
       year: 2026,
@@ -274,6 +278,7 @@ export const strings = {
       paper: "Read the paper",
       dossier: "Dossier",
       classified: "Classified",
+      noVisual: "No visual record",
       filters: { all: "All", web: "Web", devops: "DevOps", ml: "AI / ML", app: "App" },
       categories: { web: "Web", devops: "DevOps", ml: "Machine Learning", app: "Application" },
       items: {
@@ -285,7 +290,7 @@ export const strings = {
         campus: {
           title: "Campus Academic Platform",
           summary: "The deploy side of ITB Asia's information systems, from testing the pipelines as a Server Support Specialist to building them as a DevOps Engineer.",
-          detail: "ITB Asia runs dozens of systems for students, lecturers, and staff. I started out testing the Cloud Build pipelines, and now I build them, move apps off AWS CodeDeploy, and containerize systems like SITA, MEA, and the publication monitoring dashboard for Kubernetes on the local servers. The code lives on campus servers, so it stays classified.",
+          detail: "ITB Asia runs dozens of systems for students, lecturers, and staff. I started out testing the Cloud Build pipelines, and now I build them, move apps off AWS CodeDeploy, and containerize systems like SITA, MEA, the publication monitoring dashboard, the INBIS, Student Affairs, and Counseling sites, and the Moodle LMS for Kubernetes on the local servers. The code lives on campus servers, so it stays classified.",
         },
         ids: {
           title: "Hybrid CNN-LSTM Intrusion Detection",
@@ -301,6 +306,11 @@ export const strings = {
           title: "Discord Presence for Games and YouTube",
           summary: "Two background scripts that show the game you're playing, or what's on YouTube and YouTube Music, as your Discord status.",
           detail: "Two Windows scripts that run in the background. One shows the game you're playing on your Discord profile, the other shows what's on YouTube or YouTube Music with cover art and a progress bar.",
+        },
+        mihon: {
+          title: "Mihon Extensions",
+          summary: "Source extensions for the Mihon manga reader. Over 100 of my pull requests are merged into the Keiyoushi repo.",
+          detail: "Each extension teaches Mihon how to read one manga site. I add new sources, rewrite the ones that break when a site changes its layout or API, and move groups of sources onto shared themes so one fix covers all of them. Everything goes through review in the Keiyoushi repo, and more than 100 of my pull requests are merged.",
         },
         animus: {
           title: "Animus Portfolio",
@@ -451,6 +461,7 @@ export const strings = {
       paper: "Baca jurnal",
       dossier: "Berkas",
       classified: "Rahasia",
+      noVisual: "Tanpa rekaman visual",
       filters: { all: "Semua", web: "Web", devops: "DevOps", ml: "AI / ML", app: "Aplikasi" },
       categories: { web: "Web", devops: "DevOps", ml: "Machine Learning", app: "Aplikasi" },
       items: {
@@ -462,7 +473,7 @@ export const strings = {
         campus: {
           title: "Platform Akademik Kampus",
           summary: "Sisi deployment sistem informasi ITB Asia, mulai dari menguji pipeline sebagai Server Support Specialist sampai membangunnya sebagai DevOps Engineer.",
-          detail: "ITB Asia menjalankan puluhan sistem untuk mahasiswa, dosen, dan staf. Awalnya aku menguji pipeline Cloud Build, sekarang aku yang membangunnya, memindahkan aplikasi dari AWS CodeDeploy, dan mengemas sistem seperti SITA, MEA, dan dashboard monitoring publikasi ke Kubernetes di server lokal. Kodenya ada di server kampus, jadi tetap dirahasiakan.",
+          detail: "ITB Asia menjalankan puluhan sistem untuk mahasiswa, dosen, dan staf. Awalnya aku menguji pipeline Cloud Build, sekarang aku yang membangunnya, memindahkan aplikasi dari AWS CodeDeploy, dan mengemas sistem seperti SITA, MEA, dashboard monitoring publikasi, situs INBIS, Kemahasiswaan, dan Konseling, serta Moodle LMS ke Kubernetes di server lokal. Kodenya ada di server kampus, jadi tetap dirahasiakan.",
         },
         ids: {
           title: "Deteksi Intrusi Hybrid CNN-LSTM",
@@ -478,6 +489,11 @@ export const strings = {
           title: "Discord Presence for Games and YouTube",
           summary: "Dua skrip latar belakang yang menampilkan game yang sedang dimainkan, atau yang sedang diputar di YouTube dan YouTube Music, sebagai status Discord.",
           detail: "Dua skrip Windows yang jalan di latar belakang. Satu menampilkan game yang sedang dimainkan di profil Discord, satunya lagi menampilkan yang sedang diputar di YouTube atau YouTube Music lengkap dengan cover dan progress bar.",
+        },
+        mihon: {
+          title: "Ekstensi Mihon",
+          summary: "Ekstensi sumber untuk aplikasi baca manga Mihon. Lebih dari 100 pull request-ku sudah di-merge ke repo Keiyoushi.",
+          detail: "Tiap ekstensi mengajari Mihon cara membaca satu situs manga. Aku menambah sumber baru, menulis ulang sumber yang rusak saat situsnya ganti tampilan atau API, dan memindahkan beberapa sumber ke tema bersama supaya satu perbaikan berlaku untuk semuanya. Semua lewat review di repo Keiyoushi, dan lebih dari 100 pull request-ku sudah di-merge.",
         },
         animus: {
           title: "Portofolio Animus",
